@@ -1,1 +1,1 @@
-Welcome to the unh-core.github.io wiki!
+Welcome to the UNH CORE wiki!

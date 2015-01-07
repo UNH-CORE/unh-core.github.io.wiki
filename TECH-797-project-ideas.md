@@ -13,3 +13,7 @@ See [Tow carriage motion modeling and optimization](https://github.com/UNH-OE/to
   * Create case files such that a user can easily drop his or her STL files into a folder, specify wave parameters, then run the simulation.
 * 2D and/or 3D?
 * Must be validated with experimental data--either existing or new. 
+
+## CFD cluster
+
+Build ~200 core computing cluster for CFD simulations. 

@@ -1,1 +1,1 @@
-This wiki page is about the UNH RVAT.
+This wiki page is about the UNH-RVAT vertical-axis cross-flow turbine.

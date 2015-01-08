@@ -1,4 +1,4 @@
-## Measuring the true angle of attack of a cross-flow turbine
+## Measuring the true angle of attack of a cross-flow turbine blade
 * Use PIV or mount a velocity/pressure probe to a blade.
 
 ## Comparing the near-wakes of cross-flow and axial-flow turbines
